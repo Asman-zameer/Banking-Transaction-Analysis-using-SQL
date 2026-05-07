@@ -149,6 +149,4 @@ GROUP BY c.customer_id, c.name;
 
 ---
 
-# Author
 
-Zameer Sha
